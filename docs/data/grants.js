@@ -7,7 +7,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-28",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (20d left)",
+    "deadline_status": "Open (19d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483578"
   },
   {
@@ -18,7 +18,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (337d left)",
+    "deadline_status": "Open (336d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -30,8 +30,20 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (20d left)",
+    "deadline_status": "Open (19d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483579"
+  },
+  {
+    "id": "2eade25cb4",
+    "type": "Grant",
+    "title": "ASEAN and Switzerland Advance Their Sectoral Dialogue Partnership",
+    "source": "ASEAN Secretariat",
+    "open_date": "2026-11-26",
+    "close_date": "2026-11-27",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
+    "url": "https://asean.org/asean-and-switzerland-advance-their-sectoral-dialogue-partnership/",
+    "summary": "JAKARTA, 27 November 2026 – ASEAN and Switzerland convened the 11th ASEAN-Switzerland Joint Sectoral Cooperation Committee (AS-JSCC) Meeting today at the ASEAN Headquarters/ASEAN Secretariat, reaffirming their commitment to strengthen the Sectoral Dialogue Partnership. The Meeti…"
   },
   {
     "id": "f523108cba",
@@ -76,7 +88,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-18",
     "close_date": "2026-11-30",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (2d left)",
+    "deadline_status": "Closing Soon (1d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481308"
   },
   {
@@ -87,7 +99,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-18",
     "close_date": "2026-11-30",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (2d left)",
+    "deadline_status": "Closing Soon (1d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481306"
   },
   {
@@ -120,7 +132,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2026-12-03",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (5d left)",
+    "deadline_status": "Closing Soon (4d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478592"
   },
   {
@@ -263,7 +275,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2026-12-10",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (12d left)",
+    "deadline_status": "Open (11d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477720"
   },
   {
@@ -285,7 +297,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (37d left)",
+    "deadline_status": "Open (36d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
