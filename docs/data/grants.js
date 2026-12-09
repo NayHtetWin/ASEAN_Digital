@@ -18,7 +18,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-08",
     "close_date": "2026-12-14",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (6d left)",
+    "deadline_status": "Closing Soon (5d left)",
     "url": "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure/",
     "summary": "The AI4DPI project invites universities in the Asia-Pacific region to submit proposals for research and capacity-building projects that enhance Digital Public Infrastructure (DPI). Supported by the Gates Foundation and managed by the Asian Institute of Technology (AIT), the init…"
   },
@@ -30,7 +30,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-03",
     "close_date": "2027-02-01",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (55d left)",
+    "deadline_status": "Open (54d left)",
     "url": "https://www.grants.gov/search-results-detail/364308"
   },
   {
@@ -53,7 +53,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-01",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (10d left)",
+    "deadline_status": "Open (9d left)",
     "url": "https://www2.fundsforngos.org/fellowships/250-000-open-call-for-campus-sculpture-at-mohamed-bin-zayed-university-of/",
     "summary": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi invites artists worldwide to submit proposals for a large-scale sculpture for its new cultural center. The open call offers a total budget of up to $250,000, with shortlisted artists receiving $5,000 t…"
   },
@@ -65,7 +65,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-28",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (10d left)",
+    "deadline_status": "Open (9d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483578"
   },
   {
@@ -76,7 +76,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (327d left)",
+    "deadline_status": "Open (326d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -88,7 +88,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (10d left)",
+    "deadline_status": "Open (9d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483579"
   },
   {
@@ -333,7 +333,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2026-12-10",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (2d left)",
+    "deadline_status": "Closing Soon (1d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477720"
   },
   {
@@ -355,7 +355,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (27d left)",
+    "deadline_status": "Open (26d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
