@@ -1,5 +1,28 @@
 window.GRANTS_DATA = [
   {
+    "id": "179f69de41",
+    "type": "RFP/Tender",
+    "title": "EVN is accelerating digital transformation in its procurement activities. - Vietnam.vn",
+    "source": "Google News – SEA Digital Transformation Tenders",
+    "open_date": "2026-12-15",
+    "close_date": "TBD",
+    "pipeline_stage": "1-Triage",
+    "deadline_status": "Open (TBD)",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMU45a2F5VUtVNldEUHlia0ZOVVVtbWw5SzVGU0tXcEFTRTF3VnJsQ2NweW5KeWltM19vQlNWckZLbE15d3FudkVoRS00d3lGRFlNczF5UEZURnpGN1hsUmpLcGdJeUZIRWNfSUs3VWtkUFMwTHdiZkRJWmI4Q0lFRQ?oc=5",
+    "summary": "EVN is accelerating digital transformation in its procurement activities. \u0026nbsp;\u0026nbsp; Vietnam.vn"
+  },
+  {
+    "id": "a81d99cd1c",
+    "type": "RFP/Tender",
+    "title": "International Logistics Advisor hiring for intermittent working periods up to maximum 360 days during 36 months from contract signing",
+    "source": "World Bank Procurement Notices",
+    "open_date": "2026-12-15",
+    "close_date": "2027-01-05",
+    "pipeline_stage": "1-Triage",
+    "deadline_status": "Open (21d left)",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487227"
+  },
+  {
     "id": "68fe677059",
     "type": "RFP/Tender",
     "title": "Consulting firm for the establishment and management of databases and updating and calibrating of existing hydraulic/hydrological models using the new database structure within MOWRAM, including early warning system.",
@@ -7,7 +30,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-11",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (17d left)",
+    "deadline_status": "Open (16d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486493"
   },
   {
@@ -40,8 +63,8 @@ window.GRANTS_DATA = [
     "source": "FundsforNGOs",
     "open_date": "2026-12-08",
     "close_date": "2026-12-14",
-    "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (0d left)",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
     "url": "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure/",
     "summary": "The AI4DPI project invites universities in the Asia-Pacific region to submit proposals for research and capacity-building projects that enhance Digital Public Infrastructure (DPI). Supported by the Gates Foundation and managed by the Asian Institute of Technology (AIT), the init…"
   },
@@ -53,7 +76,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-03",
     "close_date": "2027-02-01",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (49d left)",
+    "deadline_status": "Open (48d left)",
     "url": "https://www.grants.gov/search-results-detail/364308"
   },
   {
@@ -76,7 +99,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-01",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (4d left)",
+    "deadline_status": "Closing Soon (3d left)",
     "url": "https://www2.fundsforngos.org/fellowships/250-000-open-call-for-campus-sculpture-at-mohamed-bin-zayed-university-of/",
     "summary": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi invites artists worldwide to submit proposals for a large-scale sculpture for its new cultural center. The open call offers a total budget of up to $250,000, with shortlisted artists receiving $5,000 t…"
   },
@@ -88,7 +111,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-28",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (4d left)",
+    "deadline_status": "Closing Soon (3d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483578"
   },
   {
@@ -99,7 +122,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (321d left)",
+    "deadline_status": "Open (320d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -111,7 +134,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2026-12-18",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (4d left)",
+    "deadline_status": "Closing Soon (3d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483579"
   },
   {
@@ -378,7 +401,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (21d left)",
+    "deadline_status": "Open (20d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
