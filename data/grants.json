@@ -7,7 +7,7 @@
     "open_date": "2026-12-18",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (13d left)",
+    "deadline_status": "Open (12d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487774"
   },
   {
@@ -18,7 +18,7 @@
     "open_date": "2026-12-16",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (13d left)",
+    "deadline_status": "Open (12d left)",
     "url": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/",
     "summary": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Autonomous Systems and Software Program (WASP) partn…"
   },
@@ -42,7 +42,7 @@
     "open_date": "2026-12-15",
     "close_date": "2027-01-05",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (18d left)",
+    "deadline_status": "Open (17d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487227"
   },
   {
@@ -53,7 +53,7 @@
     "open_date": "2026-12-11",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (13d left)",
+    "deadline_status": "Open (12d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486493"
   },
   {
@@ -99,7 +99,7 @@
     "open_date": "2026-12-03",
     "close_date": "2027-02-01",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (45d left)",
+    "deadline_status": "Open (44d left)",
     "url": "https://www.grants.gov/search-results-detail/364308"
   },
   {
@@ -121,8 +121,8 @@
     "source": "FundsforNGOs",
     "open_date": "2026-12-01",
     "close_date": "2026-12-18",
-    "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (0d left)",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
     "url": "https://www2.fundsforngos.org/fellowships/250-000-open-call-for-campus-sculpture-at-mohamed-bin-zayed-university-of/",
     "summary": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi invites artists worldwide to submit proposals for a large-scale sculpture for its new cultural center. The open call offers a total budget of up to $250,000, with shortlisted artists receiving $5,000 t…"
   },
@@ -133,8 +133,8 @@
     "source": "World Bank Procurement Notices",
     "open_date": "2026-11-28",
     "close_date": "2026-12-18",
-    "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (0d left)",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483578"
   },
   {
@@ -145,7 +145,7 @@
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (317d left)",
+    "deadline_status": "Open (316d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -156,8 +156,8 @@
     "source": "World Bank Procurement Notices",
     "open_date": "2026-11-27",
     "close_date": "2026-12-18",
-    "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (0d left)",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483579"
   },
   {
@@ -424,7 +424,7 @@
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (17d left)",
+    "deadline_status": "Open (16d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
