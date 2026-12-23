@@ -1,5 +1,17 @@
 [
   {
+    "id": "cacbced6e0",
+    "type": "RFP/Tender",
+    "title": "The Philippines Set to Turn Growth into Better Jobs, With World Bank Group Support",
+    "source": "ReliefWeb",
+    "open_date": "2026-12-23",
+    "close_date": "2026-12-22",
+    "pipeline_stage": "6-Awarded/Expired",
+    "deadline_status": "Expired",
+    "url": "https://reliefweb.int/report/philippines/philippines-set-turn-growth-better-jobs-world-bank-group-support",
+    "summary": "Country: Philippines Source: World Bank MANILA, December 22, 2026 —The World Bank Group today approved two operations to help the Philippines turn its new upper middle-income status into better jobs and lasting prosperity. Together with the recently approved project to build wor…"
+  },
+  {
     "id": "96473d76f8",
     "type": "RFP/Tender",
     "title": "Assessment of Blue Carbon as a Nature-based Solution for Climate Change Mitigation (6 location)",
@@ -7,7 +19,7 @@
     "open_date": "2026-12-18",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (9d left)",
+    "deadline_status": "Open (8d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487774"
   },
   {
@@ -18,7 +30,7 @@
     "open_date": "2026-12-16",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (9d left)",
+    "deadline_status": "Open (8d left)",
     "url": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/",
     "summary": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Autonomous Systems and Software Program (WASP) partn…"
   },
@@ -42,7 +54,7 @@
     "open_date": "2026-12-15",
     "close_date": "2027-01-05",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (14d left)",
+    "deadline_status": "Open (13d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487227"
   },
   {
@@ -53,7 +65,7 @@
     "open_date": "2026-12-11",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (9d left)",
+    "deadline_status": "Open (8d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486493"
   },
   {
@@ -99,7 +111,7 @@
     "open_date": "2026-12-03",
     "close_date": "2027-02-01",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (41d left)",
+    "deadline_status": "Open (40d left)",
     "url": "https://www.grants.gov/search-results-detail/364308"
   },
   {
@@ -145,7 +157,7 @@
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (313d left)",
+    "deadline_status": "Open (312d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -424,7 +436,7 @@
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (13d left)",
+    "deadline_status": "Open (12d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
