@@ -19,7 +19,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-18",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (6d left)",
+    "deadline_status": "Closing Soon (5d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487774"
   },
   {
@@ -30,7 +30,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-16",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (6d left)",
+    "deadline_status": "Closing Soon (5d left)",
     "url": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/",
     "summary": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Autonomous Systems and Software Program (WASP) partn…"
   },
@@ -54,7 +54,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-15",
     "close_date": "2027-01-05",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (11d left)",
+    "deadline_status": "Open (10d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487227"
   },
   {
@@ -65,7 +65,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-11",
     "close_date": "2026-12-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Closing Soon (6d left)",
+    "deadline_status": "Closing Soon (5d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486493"
   },
   {
@@ -111,7 +111,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-12-03",
     "close_date": "2027-02-01",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (38d left)",
+    "deadline_status": "Open (37d left)",
     "url": "https://www.grants.gov/search-results-detail/364308"
   },
   {
@@ -157,7 +157,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-27",
     "close_date": "2027-10-31",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (310d left)",
+    "deadline_status": "Open (309d left)",
     "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-quantum-safe-kickstarter-grant-singapore/",
     "summary": "The Quantum-Safe Kickstarter Grant, offered by the Cyber Security Agency of Singapore (CSA), aims to assist Singaporean organizations in initiating quantum-safe migration efforts. This grant encourages organizations to pilot and evaluate quantum-safe solutions, thereby strengthe…"
   },
@@ -436,7 +436,7 @@ window.GRANTS_DATA = [
     "open_date": "2026-11-17",
     "close_date": "2027-01-04",
     "pipeline_stage": "1-Triage",
-    "deadline_status": "Open (10d left)",
+    "deadline_status": "Open (9d left)",
     "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477184"
   },
   {
